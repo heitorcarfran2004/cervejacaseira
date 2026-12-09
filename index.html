@@ -515,6 +515,56 @@ h2 em{font-weight:700}
   </div>
 </section>
 
+<!-- ============ 7.5 DEPOIMENTOS (carrossel automático) ============ -->
+<section class="depoimentos" id="depoimentos">
+  <style>
+    .depoimentos{background:var(--creme);overflow:hidden}
+    .depoimentos .sub{font-size:clamp(15px,4vw,17.5px);color:var(--tinta-2);max-width:540px;margin:6px auto 0}
+    .dep-marquee{margin-top:26px;position:relative;width:100%;
+      -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+              mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+    .dep-track{display:flex;gap:16px;width:max-content;animation:dep-scroll 55s linear infinite}
+    .dep-marquee:hover .dep-track{animation-play-state:paused}
+    .dep-card{flex:0 0 auto;width:352px;background:#fff;border-radius:18px;padding:8px;
+      box-shadow:var(--sombra);border:1.5px solid var(--linha)}
+    .dep-card img{width:100%;height:auto;display:block;border-radius:12px}
+    @keyframes dep-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @media (prefers-reduced-motion:reduce){.dep-track{animation:none}
+      .dep-marquee{overflow-x:auto;-webkit-overflow-scrolling:touch}}
+    @media (max-width:600px){.dep-card{width:282px}.dep-track{animation-duration:42s}}
+  </style>
+  <div class="wrap">
+    <div class="centro surge">
+      <span class="tag"><i>💬</i>Quem já recebeu</span>
+      <h2>O que chega no nosso WhatsApp</h2>
+      <p class="sub">Mensagens reais de quem baixou as receitas e já tirou a primeira cerveja em casa.</p>
+    </div>
+  </div>
+  <div class="dep-marquee">
+    <div class="dep-track">
+      <div class="dep-card"><img src="img/depoimentos/dep-1.webp" alt="Depoimento no WhatsApp" loading="lazy"></div>
+      <div class="dep-card"><img src="img/depoimentos/dep-2.webp" alt="Depoimento no WhatsApp" loading="lazy"></div>
+      <div class="dep-card"><img src="img/depoimentos/dep-3.webp" alt="Depoimento no WhatsApp" loading="lazy"></div>
+      <div class="dep-card"><img src="img/depoimentos/dep-4.webp" alt="Depoimento no WhatsApp" loading="lazy"></div>
+      <div class="dep-card"><img src="img/depoimentos/dep-5.webp" alt="Depoimento no WhatsApp" loading="lazy"></div>
+      <div class="dep-card"><img src="img/depoimentos/dep-6.webp" alt="Depoimento no WhatsApp" loading="lazy"></div>
+      <div class="dep-card"><img src="img/depoimentos/dep-7.webp" alt="Depoimento no WhatsApp" loading="lazy"></div>
+      <div class="dep-card"><img src="img/depoimentos/dep-8.webp" alt="Depoimento no WhatsApp" loading="lazy"></div>
+      <div class="dep-card"><img src="img/depoimentos/dep-9.webp" alt="Depoimento no WhatsApp" loading="lazy"></div>
+      <!-- cópia para loop contínuo -->
+      <div class="dep-card" aria-hidden="true"><img src="img/depoimentos/dep-1.webp" alt="" loading="lazy"></div>
+      <div class="dep-card" aria-hidden="true"><img src="img/depoimentos/dep-2.webp" alt="" loading="lazy"></div>
+      <div class="dep-card" aria-hidden="true"><img src="img/depoimentos/dep-3.webp" alt="" loading="lazy"></div>
+      <div class="dep-card" aria-hidden="true"><img src="img/depoimentos/dep-4.webp" alt="" loading="lazy"></div>
+      <div class="dep-card" aria-hidden="true"><img src="img/depoimentos/dep-5.webp" alt="" loading="lazy"></div>
+      <div class="dep-card" aria-hidden="true"><img src="img/depoimentos/dep-6.webp" alt="" loading="lazy"></div>
+      <div class="dep-card" aria-hidden="true"><img src="img/depoimentos/dep-7.webp" alt="" loading="lazy"></div>
+      <div class="dep-card" aria-hidden="true"><img src="img/depoimentos/dep-8.webp" alt="" loading="lazy"></div>
+      <div class="dep-card" aria-hidden="true"><img src="img/depoimentos/dep-9.webp" alt="" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ 7. PLANOS ============ -->
 <section class="planos" id="planos">
   <div class="wrap">
